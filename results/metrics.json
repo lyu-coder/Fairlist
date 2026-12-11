@@ -1,0 +1,32 @@
+{
+  "cleaning": {
+    "raw_rows": 1562,
+    "removed_bad_values": 9,
+    "removed_price_outliers": 32,
+    "clean_rows": 1521
+  },
+  "results": {
+    "Linear (Ridge)": {
+      "R2_price": 0.727,
+      "R2_log": 0.822,
+      "MAE_$": 151117,
+      "median_abs_pct_err": 11.7,
+      "within_10pct": 43.3
+    },
+    "Random Forest": {
+      "R2_price": 0.791,
+      "R2_log": 0.855,
+      "MAE_$": 133997,
+      "median_abs_pct_err": 10.1,
+      "within_10pct": 49.9
+    },
+    "XGBoost": {
+      "R2_price": 0.839,
+      "R2_log": 0.883,
+      "MAE_$": 119125,
+      "median_abs_pct_err": 9.2,
+      "within_10pct": 53.2
+    }
+  },
+  "best": "XGBoost"
+}

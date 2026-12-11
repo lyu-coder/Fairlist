@@ -1,0 +1,7 @@
+# MLS data is not committed (see data/README.md)
+data/*.csv
+results/*.joblib
+results/ref_preds.csv
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
