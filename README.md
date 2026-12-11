@@ -38,7 +38,7 @@ notebooks/   FairList_model.ipynb, the modeling walkthrough
 results/     metrics.json, feature importance
 images/      charts used in the presentation
 web/         the web app: index.html, predict.js, model.json, homes.json, intro video, fonts
-slides/      final presentation deck
+slides/      final presentation deck (FairList_ML_Final.pptx)
 ```
 
 ## Run it
@@ -68,6 +68,8 @@ Python (pandas, scikit-learn, XGBoost, matplotlib), Jupyter, HTML/CSS/JavaScript
 
 ## Team
 
-- Xing Lyu: [role, e.g. web app and live demo]
-- [Teammate name]: [role]
-- [Teammate name]: [role]
+| Name | Role | Responsibilities |
+| --- | --- | --- |
+| Yining Xu | CEO (Vision) | Opening, problem, business model and the ask |
+| Xing Lyu | Solution Architect (Product) | Built the website and ran the live demo |
+| Fengyuan He | CTO (Model) | Data, XGBoost model, evidence and roadmap |
